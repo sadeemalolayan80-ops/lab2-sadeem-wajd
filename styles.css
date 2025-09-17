@@ -1,0 +1,37 @@
+
+body {
+    background-color: #9bc4e7;  
+    font-family: Arial, sans-serif; 
+    color: #070606; 
+    text-align: left; 
+}
+
+
+h1 {
+    color: rgb(169, 10, 243);
+    margin: 20px;
+    padding: 10px;
+    text-align: center; 
+
+}
+
+
+p {
+    color: #444;
+    margin: 15px;
+    padding: 10px;
+}
+
+
+img {
+    width: 300px;
+    display: block;
+    margin: 60px auto; 
+}
+
+ul, ol {
+    text-align: left;
+    display: inline-block; 
+    margin: 5px;
+    padding: 5px;
+}
